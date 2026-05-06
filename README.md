@@ -389,8 +389,8 @@ You send to: 7712345678 (WAVE_SN)
 
 Built as a Computer Science Capstone project.
 
-- **[Your Name]** — Machine A, Gateway, Frontend, Database design
-- **[Classmate Name]** — Machine B, International servers (Sénégal + Burkina Faso)
+- **[Joel Amani]** — Machine A, Gateway, Frontend, Database design
+- **[Dembele Oumar François]** — Machine B, International servers (Sénégal + Burkina Faso)
 
 ---
 
